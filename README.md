@@ -1,1 +1,1 @@
-# leetcode-subeission
+# leetcode-submission
